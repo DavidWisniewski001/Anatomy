@@ -15,6 +15,7 @@ Changes made after copying the original project at commit `1482e84`. Everything 
 
 - New README, and `NOTICE.md` with credits.
 - `SKILL.md` lists the `push-button` example, which it had left out.
+- The `raptor-engine` pages and the README name the public sources of the engine's figures.
 
 ## [Unreleased]
 
