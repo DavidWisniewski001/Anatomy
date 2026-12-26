@@ -14,6 +14,7 @@ People named in the original project's commit history: Ryan (also "R."), Rudy Ce
 |---|---|
 | `README.md`, `NOTICE.md` | Written for this version |
 | `SKILL.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md` | Original, edited |
+| `examples/raptor-engine/`: `build.mjs`, `raptor.css` and the two pages | Original, with sources added to the caption |
 | Everything else, including `kit/`, `scripts/`, `examples/`, `references/` and the images | Original, unchanged |
 
 ## Removed

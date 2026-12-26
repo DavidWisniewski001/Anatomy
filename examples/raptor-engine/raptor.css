@@ -357,3 +357,7 @@
   fill: var(--anatomy-shade-0);
   stroke: none;
 }
+
+.rp-sources a {
+  color: inherit;
+}

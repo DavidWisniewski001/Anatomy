@@ -105,4 +105,4 @@ To update, run `git pull` inside the `anatomy` folder, or replace it with a newe
 
 Released under the [MIT License](LICENSE), copyright (c) 2026 Ryan. Based on [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) and its contributors. [NOTICE.md](NOTICE.md) lists the source and every change.
 
-Raptor is a SpaceX engine name, used here only to describe the example. This project is not connected with SpaceX.
+Raptor is a SpaceX engine name, used here only to describe the example. This project is not connected with SpaceX. The engine's figures are published ones: thrust (230 tf), dry mass (1,630 kg) and mixture ratio (3.6 : 1) from [Wikipedia](https://en.wikipedia.org/wiki/SpaceX_Raptor), and chamber pressure (300 bar) from [Everyday Astronaut](https://everydayastronaut.com/spacex-raptor-engine-comparison/). The 1.3 m shown as the nozzle exit in the PDFs is published by Wikipedia as the engine's diameter. The drawing is simplified and not to scale.
